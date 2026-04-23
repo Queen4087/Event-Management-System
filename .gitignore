@@ -1,0 +1,27 @@
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Environment
+**/.env
+**/.env.backup
+**/.env.production
+**/.env.local
+**/.env.*.local
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build outputs
+**/dist/
+**/public/build/
+**/public/storage
+**/storage/*.key
+**/storage/pail
+**/.phpunit.cache
+**/public/hot
