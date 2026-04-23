@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #4F46E5;
+  --color-primary-focus: #4338CA;
+  --color-background-dark: #0f172a;
+  --color-surface-dark: rgba(30, 41, 59, 0.7);
+  --color-surface-light: rgba(255, 255, 255, 0.7);
+}
+
+@layer base {
+  body {
+    background-color: theme('color.gray.50');
+    color: theme('color.gray.900');
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .dark body {
+    background-color: var(--color-background-dark);
+    color: theme('color.gray.100');
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: var(--color-surface-light);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .dark .glass {
+    background: var(--color-surface-dark);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
